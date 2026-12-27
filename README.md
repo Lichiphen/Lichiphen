@@ -62,6 +62,7 @@
 | [えいごでおぼえる！絵文字あわせゲーム](https://lichiphen.com/games/eawase/) | 絵文字を合わせながら英語をおぼえるゲーム |
 | [幽玄の記憶](https://lichiphen.com/games/Memories_of_the_Ethereal/) | 微ホラーのノンフィクションノベルゲーム |
 | [少女は咲う](https://lichiphen.com/games/A_Girl_Laughter/) | 少女と青年の話を描くノベルゲーム |
+| [少女は咲う サンプルプロジェクト](https://lichiphen.com/#materials) | 「少女は咲う」の RPGツクールMZ 用サンプルプロジェクト。リンク先の「素材・配布」の一覧からダウンロードできます |
 | [XXX好きなカノジョ](https://lichiphen.com/lp/xxxsukina_kanojo/) | 社会人 1 年生とメンヘラ女学生の、ショート純愛物語（R15） |
 | [もちものチェック！忘れものはないかな？](https://lichiphen.com/lp/mochimono-check/) | PC・スマートフォン対応の、ものさがしゲーム |
 

@@ -62,6 +62,7 @@ Small tools for personal websites. No database, no external services: just put t
 | [Emoji matching game (えいごでおぼえる！絵文字あわせゲーム)](https://lichiphen.com/games/eawase/) | Learn English words by matching emoji |
 | [Memories of the Ethereal (幽玄の記憶)](https://lichiphen.com/games/Memories_of_the_Ethereal/) | A slightly scary non-fiction novel game |
 | [A Girl Laughter (少女は咲う)](https://lichiphen.com/games/A_Girl_Laughter/) | A novel game about a girl and a young man |
+| [A Girl Laughter sample project (少女は咲う サンプルプロジェクト)](https://lichiphen.com/#materials) | The RPG Maker MZ sample project for the game above. Download it from the "素材・配布" (Materials) list on the linked page |
 | [XXX好きなカノジョ](https://lichiphen.com/lp/xxxsukina_kanojo/) | A short love story about a first-year office worker and an emotionally unstable student (ages 15+) |
 | [もちものチェック！忘れものはないかな？](https://lichiphen.com/lp/mochimono-check/) | A find-the-item game for PC and smartphones |
 
